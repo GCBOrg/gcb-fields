@@ -1,15 +1,15 @@
 {
   "name": "@wordpress-gcb/fields",
   "version": "0.4.0",
-  "description": "GCB typed-field controls, inspector renderer, and schema — decoupled from the WordPress plugin so any Gutenberg/headless editor can use them.",
+  "description": "The typed field controls from Gutenberg Control Blocks, with an inspector renderer and schema helpers, for any Gutenberg or headless editor.",
   "license": "GPL-2.0-or-later",
   "homepage": "https://gutenbergcontrolblocks.com",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/wordpress-gcb/gcb-fields.git"
+    "url": "git+https://github.com/GCBOrg/gcb-fields.git"
   },
   "bugs": {
-    "url": "https://github.com/wordpress-gcb/gcb-fields/issues"
+    "url": "https://github.com/GCBOrg/gcb-fields/issues"
   },
   "keywords": [
     "wordpress",

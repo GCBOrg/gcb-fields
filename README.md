@@ -1,14 +1,13 @@
 # @wordpress-gcb/fields
 
-Typed-field UI for the WordPress block editor: control components, an inspector
-renderer that turns a `block.fields.json` schema into a settings panel, plus
-conditional-logic and validation helpers — **decoupled from any plugin**. Host
-data (design tokens, media picker, etc.) is injected, so the same controls run
-inside the [GCB Lite plugin](https://github.com/wordpress-gcb/gutenberg-control-blocks-lite),
-a meta box, or a headless editor.
+The field controls from [Gutenberg Control Blocks](https://gutenbergcontrolblocks.com) (GCB), as a package of their own.
 
-This is the free, open core of **[GCB](https://gutenbergcontrolblocks.com)** —
-[Gutenberg Control Blocks](https://gutenbergcontrolblocks.com).
+GCB is a paid WordPress plugin for developers and agencies: you build a custom Gutenberg block from three plain files (`block.json`, `block.fields.json` and `render.php`), with no React to write, no build step and nothing to register. This package is the part of it that draws a block's fields in the editor. It is open source (GPL-2.0-or-later). **It is not the plugin**, and you don't need it to build blocks with GCB: the plugin already includes it.
+
+Use this package when you want GCB's typed fields somewhere else: your own block's inspector, a meta box, or a headless editor. It gives you the control components, a renderer that turns the `controls` array from a `block.fields.json` into a settings panel, and the conditional-logic and validation helpers. What the controls need from the host (design tokens, a media picker and so on) is passed in, so nothing here depends on the plugin.
+
+- Building blocks with GCB: [how to build a block](https://gutenbergcontrolblocks.com/guides/how-to-build-a-block/), [the docs](https://github.com/GCBOrg/gcb-docs) and [example blocks](https://github.com/GCBOrg/gcb-examples).
+- Every field type and what it stores: [the field reference](https://gutenbergcontrolblocks.com/docs/fields/).
 
 ## Install
 
@@ -65,9 +64,10 @@ editor globals.
 ## Links
 
 - **Website:** <https://gutenbergcontrolblocks.com>
-- **Source:** <https://github.com/wordpress-gcb/gcb-fields>
-- **Issues:** <https://github.com/wordpress-gcb/gcb-fields/issues>
-- **GCB Lite plugin:** <https://github.com/wordpress-gcb/gutenberg-control-blocks-lite>
+- **Docs:** <https://github.com/GCBOrg/gcb-docs>
+- **Example blocks:** <https://github.com/GCBOrg/gcb-examples>
+- **Source:** <https://github.com/GCBOrg/gcb-fields>
+- **Issues:** <https://github.com/GCBOrg/gcb-fields/issues>
 
 ## License
 

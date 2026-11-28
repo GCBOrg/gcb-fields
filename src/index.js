@@ -9,7 +9,7 @@
  * window.gcbLite fallback so the existing plugin keeps working unchanged while
  * it adopts the SDK.
  *
- * Not included (stays in the plugin — see gcb-pro/docs/eject-blocks-scope.md):
+ * Not included (stays in the plugin):
  * the gcb/repeater InnerBlocks *block* + useRepeaterSeeding/useRepeaterValidation
  * (editor-coupled), the PHP-preview pipeline, focus-field handling, the admin
  * builder. The repeater *control* (form-of-forms field) IS included.

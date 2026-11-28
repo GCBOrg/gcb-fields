@@ -30,7 +30,7 @@
  *   - enableFixedBackground   (default true)  → background-attachment: fixed
  *   - enableZoom              (default true)  → zoom 1–3× about the focal point (cover)
  *   - contained               ('logos' | 'alike', default none) → a picture that must show
- *                                               its whole object (gcb-pro's data-gcb-contain):
+ *                                               its whole object (data-gcb-contain):
  *                                               nothing that crops or moves it is offered; a
  *                                               logo gets a Scale (80–125%) for a file that
  *                                               reads light or carries its own padding
